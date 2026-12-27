@@ -25,7 +25,7 @@ class Wallet:
 
 my_wallet = Wallet()
   
-my_wallet.add_transaction(Transaction(3000, "Salary", "income", "2026-12-01"))
+my_wallet.add_transaction(Transaction(3000, input("Enter category transaction?"),input("Enter transcation type? income or expense "), "2026-12-01"))
 my_wallet.add_transaction(Transaction(85.50, "Groceries", "expense", "2026-12-03"))
 my_wallet.add_transaction(Transaction(120, "Utilities", "expense", "2026-12-05"))
 
